@@ -619,3 +619,16 @@ a:focus-visible {
     transform: none;
   }
 }
+
+body {
+  font-family: var(--font-inter), sans-serif;
+}
+
+.brand,
+.hero-buttons button,
+.tools-list li,
+.project-company,
+.contact-section h2,
+.contact-email {
+  font-family: var(--font-space-mono), monospace;
+}

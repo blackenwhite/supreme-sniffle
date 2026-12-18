@@ -1,34 +1,13 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nabajyoti Majumdar</title>
-    <meta
-      name="description"
-      content="Nabajyoti Majumdar, software engineer. Backend systems, Kafka, and distributed services."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <noscript>
-      <style>
-        .reveal {
-          opacity: 1;
-          transform: none;
-        }
-      </style>
-    </noscript>
-  </head>
-  <body>
-    <nav class="navbar">
-      <div class="navbar-container">
-        <a class="brand" href="#top">Nabajyoti Majumdar</a>
-        <div class="nav-links" id="nav-links">
+import { SiteBehaviors } from "../components/site-behaviors";
+
+export default function HomePage() {
+  return (
+    <>
+      <SiteBehaviors />
+<nav className="navbar">
+      <div className="navbar-container">
+        <a className="brand" href="#top">Nabajyoti Majumdar</a>
+        <div className="nav-links" id="nav-links">
           <a href="#top">Home</a>
           <a href="#projects">Projects</a>
           <a href="#personal">Personal</a>
@@ -37,7 +16,7 @@
           <a href="#contact">Contact</a>
         </div>
         <button
-          class="menu-toggle"
+          className="menu-toggle"
           id="menu-toggle"
           type="button"
           aria-label="Toggle menu"
@@ -51,11 +30,11 @@
       </div>
     </nav>
 
-    <header class="hero-section" id="top">
-      <div class="hero-text">
+    <header className="hero-section" id="top">
+      <div className="hero-text">
         <h1>
           Hi, I'm<br />
-          <span class="typing-name" aria-label="Nabajyoti Majumdar"></span>
+          <span className="typing-name" aria-label="Nabajyoti Majumdar"></span>
         </h1>
         <p id="hero-subhead">Software Engineer</p>
         <p id="hero-description">
@@ -63,11 +42,11 @@
           Distributed services, Kafka, and the reliability work behind real
           launches.
         </p>
-        <div class="hero-buttons">
+        <div className="hero-buttons">
           <button id="hero-button1" type="button">View my work</button>
           <button id="hero-button2" type="button">Contact</button>
         </div>
-        <div class="social-links">
+        <div className="social-links">
           <a
             href="https://github.com/blackenwhite"
             target="_blank"
@@ -102,8 +81,8 @@
         </div>
       </div>
       <img
-        class="hero-image"
-        src="assassins_creed.jpeg"
+        className="hero-image"
+        src="/assassins_creed.jpeg"
         width="443"
         height="692"
         alt="Assassin's Creed character in a white hood and red sash"
@@ -112,11 +91,11 @@
 
     <hr />
 
-    <section class="tools-section reveal" aria-label="Tools">
+    <section className="tools-section reveal" aria-label="Tools">
       <h2>Tools</h2>
-      <div class="tools-wrapper">
-        <div class="tools-track">
-          <ul class="tools-list">
+      <div className="tools-wrapper">
+        <div className="tools-track">
+          <ul className="tools-list">
             <li>Java</li>
             <li>C++</li>
             <li>Python</li>
@@ -130,7 +109,7 @@
             <li>Terraform</li>
             <li>Grafana</li>
           </ul>
-          <ul class="tools-list" aria-hidden="true">
+          <ul className="tools-list" aria-hidden="true">
             <li>Java</li>
             <li>C++</li>
             <li>Python</li>
@@ -150,51 +129,51 @@
 
     <hr />
 
-    <section class="works" id="projects">
-      <h2 class="reveal">My work</h2>
-      <article class="project-feature reveal">
-        <p class="project-company">Uber</p>
+    <section className="works" id="projects">
+      <h2 className="reveal">My work</h2>
+      <article className="project-feature reveal">
+        <p className="project-company">Uber</p>
         <h3>Deal Drops Promotions</h3>
         <p>
           Timers, sold-out states, signposts, and badges at 10K peak QPS.
           $11M order value across 350K orders.
         </p>
       </article>
-      <div class="project-grid">
-        <article class="project-card reveal">
-          <p class="project-company">Uber</p>
+      <div className="project-grid">
+        <article className="project-card reveal">
+          <p className="project-company">Uber</p>
           <h3>Sephora Tiered Loyalty Offers</h3>
           <p>
             Tier-specific offers for Rouge, VIB, and Insider. About $1M in
             sales across 50K orders.
           </p>
         </article>
-        <article class="project-card reveal">
-          <p class="project-company">Uber</p>
+        <article className="project-card reveal">
+          <p className="project-company">Uber</p>
           <h3>One Glance Comprehension</h3>
           <p>
             Item pricing, offers, ratings, and nutrition across 16+ countries
             and 2,100+ scenarios.
           </p>
         </article>
-        <article class="project-card reveal">
-          <p class="project-company">Uber</p>
+        <article className="project-card reveal">
+          <p className="project-company">Uber</p>
           <h3>Slack on-call assistant</h3>
           <p>
             An assistant that suggests the owning team and a first diagnosis,
             so primary and secondary on-call spend less time on triage.
           </p>
         </article>
-        <article class="project-card reveal">
-          <p class="project-company">Atlassian</p>
+        <article className="project-card reveal">
+          <p className="project-company">Atlassian</p>
           <h3>Data-quality pipelines</h3>
           <p>
             Detection cut from 4+ hours to under 30 minutes for products with
             4.5M MAU, and compliance pipelines over 750M+ daily events.
           </p>
         </article>
-        <article class="project-card reveal">
-          <p class="project-company">SAP Labs</p>
+        <article className="project-card reveal">
+          <p className="project-company">SAP Labs</p>
           <h3>Notifications runtime</h3>
           <p>
             Kafka processing and a Spring Boot runtime for cross-platform
@@ -206,15 +185,15 @@
 
     <hr />
 
-    <section class="works" id="personal">
-      <h2 class="reveal">Personal projects</h2>
+    <section className="works" id="personal">
+      <h2 className="reveal">Personal projects</h2>
       <a
-        class="project-feature reveal"
+        className="project-feature reveal"
         href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/lsm/"
         target="_blank"
         rel="noopener noreferrer"
       >
-        <p class="project-company">Java</p>
+        <p className="project-company">Java</p>
         <h3>LSM store</h3>
         <p>
           An integer-key store returns a write only after a shared commit-log
@@ -223,14 +202,14 @@
           sorted runs from newest to oldest, and delete writes a tombstone.
         </p>
       </a>
-      <div class="project-grid">
+      <div className="project-grid">
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week7/kafkabrokerpg/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Kafka-like broker with Postgres</h3>
           <p>
             An in-process broker stores topics, records, partitions, offsets,
@@ -240,12 +219,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/bloom/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Counting Bloom filter</h3>
           <p>
             The filter takes a configurable slot count and hash count, and it
@@ -255,12 +234,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/Rustom/system-design-arpit-bh/week5/multithreadedtcp"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Rust</p>
+          <p className="project-company">Rust</p>
           <h3>Multi-threaded TCP servers</h3>
           <p>
             Three TCP servers answer ping with pong. One handles a single
@@ -271,12 +250,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/gfs/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>In-memory Google File System</h3>
           <p>
             The master tracks ordered chunk handles and which chunkservers hold
@@ -286,12 +265,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/toycdn/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Toy CDN</h3>
           <p>
             An edge on port 8081 stores origin responses in memory, each with a
@@ -301,12 +280,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/cdnfailover/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>CDN failover</h3>
           <p>
             Two origins serve the same site, and one CDN process routes by the
@@ -316,12 +295,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/unreadmessages/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Unread message indicator</h3>
           <p>
             Unread count is a COUNT(*) at read time over 1 million messages,
@@ -333,12 +312,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week1/db/sharding/prototype/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>PostgreSQL sharding prototype</h3>
           <p>
             The prototype routes users across two PostgreSQL shards. Reads are
@@ -346,12 +325,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/postgressharding/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>PostgreSQL sharding lab</h3>
           <p>
             The lab creates logical PostgreSQL databases with the same users,
@@ -363,12 +342,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week1/mysql/replica/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>MySQL primary and read replica</h3>
           <p>
             The prototype sets up replication with global transaction
@@ -377,12 +356,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/neo4j/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Neo4j ingest and pagination</h3>
           <p>
             A Java driver demo loads Person nodes and FOLLOWS edges in batches.
@@ -391,12 +370,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/dynamodb/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>DynamoDB on Postgres</h3>
           <p>
             One DynamoDB table is one Postgres table. The primary key is the
@@ -407,12 +386,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week5/bitcask/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Bitcask</h3>
           <p>
             A single-threaded append-only store writes each put to the active
@@ -423,12 +402,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/s3presign/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>S3 pre-signed URL</h3>
           <p>
             A Signature Version 4 signer puts the signature in the query string
@@ -438,12 +417,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/broadcast/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Redis broadcast</h3>
           <p>
             Each ChatServer publishes a typed line to the broadcast channel,
@@ -452,12 +431,12 @@
           </p>
         </a>
         <a
-          class="project-card reveal"
+          className="project-card reveal"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/snowflake/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <p class="project-company">Java</p>
+          <p className="project-company">Java</p>
           <h3>Snowflake IDs</h3>
           <p>
             A plain Java HTTP API builds each id on this machine from a
@@ -472,25 +451,25 @@
 
     <hr />
 
-    <section class="timeline-section reveal" id="experience">
+    <section className="timeline-section reveal" id="experience">
       <h2>Experience</h2>
-      <div class="timeline-container">
-        <article class="timeline-item">
-          <div class="timeline-date">Nov 2025 to Present</div>
-          <div class="timeline-content">
+      <div className="timeline-container">
+        <article className="timeline-item">
+          <div className="timeline-date">Nov 2025 to Present</div>
+          <div className="timeline-content">
             <h3>Software Engineer II</h3>
-            <p class="timeline-place">Uber, Bengaluru</p>
+            <p className="timeline-place">Uber, Bengaluru</p>
             <p>
               Deal Drops, Sephora loyalty, One Glance, Poland Omnibus
               disclaimers, and the Slack assistant.
             </p>
           </div>
         </article>
-        <article class="timeline-item">
-          <div class="timeline-date">Dec 2024 to Oct 2025</div>
-          <div class="timeline-content">
+        <article className="timeline-item">
+          <div className="timeline-date">Dec 2024 to Oct 2025</div>
+          <div className="timeline-content">
             <h3>Software Engineer II</h3>
-            <p class="timeline-place">Atlassian, Bengaluru</p>
+            <p className="timeline-place">Atlassian, Bengaluru</p>
             <p>
               Incident signals (40% faster response), FDS bootstrap retry (30%
               less manual work, 2 weeks faster rollout), SignalFx and
@@ -499,22 +478,22 @@
             </p>
           </div>
         </article>
-        <article class="timeline-item">
-          <div class="timeline-date">Jul 2021 to Oct 2024</div>
-          <div class="timeline-content">
+        <article className="timeline-item">
+          <div className="timeline-date">Jul 2021 to Oct 2024</div>
+          <div className="timeline-content">
             <h3>Software Developer II</h3>
-            <p class="timeline-place">SAP Labs, Bengaluru</p>
+            <p className="timeline-place">SAP Labs, Bengaluru</p>
             <p>
               Kafka notifications, a HANA datasource cache (50% faster reads),
               and tenant package import and export.
             </p>
           </div>
         </article>
-        <article class="timeline-item">
-          <div class="timeline-date">Jul 2017 to May 2021</div>
-          <div class="timeline-content">
+        <article className="timeline-item">
+          <div className="timeline-date">Jul 2017 to May 2021</div>
+          <div className="timeline-content">
             <h3>Bachelor of Technology</h3>
-            <p class="timeline-place">
+            <p className="timeline-place">
               Indian Institute of Technology Bombay, Mumbai
             </p>
           </div>
@@ -524,35 +503,34 @@
 
     <hr />
 
-    <section class="timeline-section reveal" id="certificate">
+    <section className="timeline-section reveal" id="certificate">
       <h2>Certifications</h2>
-      <p class="empty-note">This section is empty for now.</p>
+      <p className="empty-note">This section is empty for now.</p>
     </section>
 
     <hr />
 
-    <section class="contact-section reveal" id="contact">
+    <section className="contact-section reveal" id="contact">
       <h2>Let's work together</h2>
-      <p class="contact-subtext">
+      <p className="contact-subtext">
         If you are hiring for backend work, or you want to talk through a
         system, write me.
       </p>
-      <a class="contact-email" href="mailto:navajm98@gmail.com">
+      <a className="contact-email" href="mailto:navajm98@gmail.com">
         navajm98@gmail.com
       </a>
     </section>
 
-    <footer class="site-footer">
-      <div class="footer-left">
+    <footer className="site-footer">
+      <div className="footer-left">
         <p>Open to backend roles.</p>
         <p>Distributed systems, services, and the path to production.</p>
       </div>
-      <div class="footer-right">
+      <div className="footer-right">
         <p>New York</p>
         <p>© 2026 Nabajyoti Majumdar</p>
       </div>
     </footer>
-
-    <script src="script.js"></script>
-  </body>
-</html>
+    </>
+  );
+}
