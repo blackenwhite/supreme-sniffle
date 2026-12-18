@@ -4,15 +4,16 @@ export default function HomePage() {
   return (
     <>
       <SiteBehaviors />
+      <a className="skip-link" href="#content">
+        Skip to content
+      </a>
 <nav className="navbar">
       <div className="navbar-container">
         <a className="brand" href="#top">Nabajyoti Majumdar</a>
         <div className="nav-links" id="nav-links">
-          <a href="#top">Home</a>
-          <a href="#projects">Projects</a>
+          <a href="#projects">Work</a>
           <a href="#personal">Personal</a>
           <a href="#experience">Experience</a>
-          <a href="#certificate">Certificate</a>
           <a href="#contact">Contact</a>
         </div>
         <button
@@ -30,11 +31,13 @@ export default function HomePage() {
       </div>
     </nav>
 
+    <main id="content">
     <header className="hero-section" id="top">
       <div className="hero-text">
+        <p className="hero-status">Open to backend roles</p>
         <h1>
           Hi, I'm<br />
-          <span className="typing-name" aria-label="Nabajyoti"></span>
+          <span className="hero-name">Nabajyoti</span>
         </h1>
         <p id="hero-subhead">Software Engineer</p>
         <p id="hero-description">
@@ -43,8 +46,8 @@ export default function HomePage() {
           launches.
         </p>
         <div className="hero-buttons">
-          <button id="hero-button1" type="button">View my work</button>
-          <button id="hero-button2" type="button">Contact</button>
+          <a id="hero-button1" href="#projects">View my work</a>
+          <a id="hero-button2" href="#contact">Contact</a>
         </div>
         <div className="social-links">
           <a
@@ -89,49 +92,30 @@ export default function HomePage() {
       />
     </header>
 
-    <hr />
-
-    <section className="tools-section reveal" aria-label="Tools">
+    <section className="tools-section" aria-label="Tools">
       <h2>Tools</h2>
-      <div className="tools-wrapper">
-        <div className="tools-track">
-          <ul className="tools-list">
-            <li>Java</li>
-            <li>C++</li>
-            <li>Python</li>
-            <li>Spring Boot</li>
-            <li>Kafka</li>
-            <li>SQL</li>
-            <li>DynamoDB</li>
-            <li>OpenSearch</li>
-            <li>AWS</li>
-            <li>Docker</li>
-            <li>Terraform</li>
-            <li>Grafana</li>
-          </ul>
-          <ul className="tools-list" aria-hidden="true">
-            <li>Java</li>
-            <li>C++</li>
-            <li>Python</li>
-            <li>Spring Boot</li>
-            <li>Kafka</li>
-            <li>SQL</li>
-            <li>DynamoDB</li>
-            <li>OpenSearch</li>
-            <li>AWS</li>
-            <li>Docker</li>
-            <li>Terraform</li>
-            <li>Grafana</li>
-          </ul>
-        </div>
-      </div>
+      <ul className="tools-list">
+        <li>Java</li>
+        <li>C++</li>
+        <li>Python</li>
+        <li>Spring Boot</li>
+        <li>Kafka</li>
+        <li>SQL</li>
+        <li>DynamoDB</li>
+        <li>OpenSearch</li>
+        <li>AWS</li>
+        <li>Docker</li>
+        <li>Terraform</li>
+        <li>Grafana</li>
+      </ul>
     </section>
 
-    <hr />
-
     <section className="works" id="projects">
-      <h2 className="reveal">My work</h2>
-      <article className="project-feature reveal">
+      <h2>My work</h2>
+      <p className="section-lede">
+        Launches at Uber, Atlassian, and SAP Labs.
+      </p>
+      <article className="project-feature">
         <p className="project-company">Uber</p>
         <h3>Deal Drops Promotions</h3>
         <p>
@@ -140,7 +124,7 @@ export default function HomePage() {
         </p>
       </article>
       <div className="project-grid">
-        <article className="project-card reveal">
+        <article className="project-card">
           <p className="project-company">Uber</p>
           <h3>Sephora Tiered Loyalty Offers</h3>
           <p>
@@ -148,7 +132,7 @@ export default function HomePage() {
             sales across 50K orders.
           </p>
         </article>
-        <article className="project-card reveal">
+        <article className="project-card">
           <p className="project-company">Uber</p>
           <h3>One Glance Comprehension</h3>
           <p>
@@ -156,7 +140,7 @@ export default function HomePage() {
             and 2,100+ scenarios.
           </p>
         </article>
-        <article className="project-card reveal">
+        <article className="project-card">
           <p className="project-company">Uber</p>
           <h3>Slack on-call assistant</h3>
           <p>
@@ -164,7 +148,7 @@ export default function HomePage() {
             so primary and secondary on-call spend less time on triage.
           </p>
         </article>
-        <article className="project-card reveal">
+        <article className="project-card">
           <p className="project-company">Atlassian</p>
           <h3>Data-quality pipelines</h3>
           <p>
@@ -172,7 +156,7 @@ export default function HomePage() {
             4.5M MAU, and compliance pipelines over 750M+ daily events.
           </p>
         </article>
-        <article className="project-card reveal">
+        <article className="project-card">
           <p className="project-company">SAP Labs</p>
           <h3>Notifications runtime</h3>
           <p>
@@ -183,12 +167,13 @@ export default function HomePage() {
       </div>
     </section>
 
-    <hr />
-
     <section className="works" id="personal">
-      <h2 className="reveal">Personal projects</h2>
+      <h2>Personal projects</h2>
+      <p className="section-lede">
+        Storage, queues, files, and databases. Each card links to the code.
+      </p>
       <a
-        className="project-feature reveal"
+        className="project-feature"
         href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/lsm/"
         target="_blank"
         rel="noopener noreferrer"
@@ -204,7 +189,7 @@ export default function HomePage() {
       </a>
       <div className="project-grid">
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week7/kafkabrokerpg/"
           target="_blank"
           rel="noopener noreferrer"
@@ -219,7 +204,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/bloom/"
           target="_blank"
           rel="noopener noreferrer"
@@ -234,7 +219,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/Rustom/system-design-arpit-bh/week5/multithreadedtcp"
           target="_blank"
           rel="noopener noreferrer"
@@ -250,7 +235,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/gfs/"
           target="_blank"
           rel="noopener noreferrer"
@@ -265,7 +250,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/toycdn/"
           target="_blank"
           rel="noopener noreferrer"
@@ -280,7 +265,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/cdnfailover/"
           target="_blank"
           rel="noopener noreferrer"
@@ -295,7 +280,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/unreadmessages/"
           target="_blank"
           rel="noopener noreferrer"
@@ -312,7 +297,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week1/db/sharding/prototype/"
           target="_blank"
           rel="noopener noreferrer"
@@ -325,7 +310,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/postgressharding/"
           target="_blank"
           rel="noopener noreferrer"
@@ -342,7 +327,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week1/mysql/replica/"
           target="_blank"
           rel="noopener noreferrer"
@@ -356,7 +341,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/neo4j/"
           target="_blank"
           rel="noopener noreferrer"
@@ -370,7 +355,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/dynamodb/"
           target="_blank"
           rel="noopener noreferrer"
@@ -386,7 +371,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week5/bitcask/"
           target="_blank"
           rel="noopener noreferrer"
@@ -402,7 +387,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/s3presign/"
           target="_blank"
           rel="noopener noreferrer"
@@ -417,7 +402,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/broadcast/"
           target="_blank"
           rel="noopener noreferrer"
@@ -431,7 +416,7 @@ export default function HomePage() {
           </p>
         </a>
         <a
-          className="project-card reveal"
+          className="project-card"
           href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/snowflake/"
           target="_blank"
           rel="noopener noreferrer"
@@ -449,9 +434,7 @@ export default function HomePage() {
       </div>
     </section>
 
-    <hr />
-
-    <section className="timeline-section reveal" id="experience">
+    <section className="timeline-section" id="experience">
       <h2>Experience</h2>
       <div className="timeline-container">
         <article className="timeline-item">
@@ -501,16 +484,7 @@ export default function HomePage() {
       </div>
     </section>
 
-    <hr />
-
-    <section className="timeline-section reveal" id="certificate">
-      <h2>Certifications</h2>
-      <p className="empty-note">This section is empty for now.</p>
-    </section>
-
-    <hr />
-
-    <section className="contact-section reveal" id="contact">
+    <section className="contact-section" id="contact">
       <h2>Let's work together</h2>
       <p className="contact-subtext">
         If you are hiring for backend work, or you want to talk through a
@@ -531,6 +505,7 @@ export default function HomePage() {
         <p>© 2026 Nabajyoti Majumdar</p>
       </div>
     </footer>
+    </main>
     </>
   );
 }

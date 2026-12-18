@@ -29,12 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceMono.variable}`}>
-      <body>
-        <noscript>
-          <style>{`.reveal { opacity: 1; transform: none; }`}</style>
-        </noscript>
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
