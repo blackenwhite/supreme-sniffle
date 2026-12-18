@@ -5,7 +5,7 @@ import { useEffect } from "react";
 export function SiteBehaviors() {
   useEffect(() => {
     const typingName = document.querySelector(".typing-name");
-    const fullName = "Nabajyoti Majumdar";
+    const fullName = "Nabajyoti";
     const reduceMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)",
     ).matches;
