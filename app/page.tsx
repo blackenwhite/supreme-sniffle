@@ -36,7 +36,7 @@ export default function HomePage() {
       <div className="hero-text">
         <h1>
           Hi, I'm<br />
-          <span className="hero-name">Nabajyoti</span>
+          <span className="typing-name" aria-label="Nabajyoti"></span>
         </h1>
         <p id="hero-subhead">Software Engineer</p>
         <p id="hero-description">

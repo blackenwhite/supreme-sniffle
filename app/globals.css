@@ -171,8 +171,25 @@ hr {
   letter-spacing: -0.03em;
 }
 
-.hero-name {
+.typing-name {
   display: inline;
+}
+
+.typing-name::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 0.82em;
+  margin-left: 4px;
+  background: rgba(255, 255, 255, 0.85);
+  vertical-align: -0.05em;
+  animation: blink 0.7s steps(1, end) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
 }
 
 #hero-subhead {
@@ -595,6 +612,10 @@ a:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .typing-name::after {
+    animation: none;
   }
 }
 

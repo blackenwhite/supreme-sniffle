@@ -6,6 +6,32 @@ const SECTION_IDS = ["projects", "personal", "experience", "contact"];
 
 export function SiteBehaviors() {
   useEffect(() => {
+    const typingName = document.querySelector(".typing-name");
+    const fullName = "Nabajyoti";
+    const reduceMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    let timeoutId = 0;
+    let cancelled = false;
+
+    if (typingName instanceof HTMLElement) {
+      if (reduceMotion) {
+        typingName.textContent = fullName;
+      } else {
+        let index = 0;
+        const typeNext = () => {
+          if (cancelled || index >= fullName.length) {
+            return;
+          }
+          typingName.textContent = fullName.slice(0, index + 1);
+          index += 1;
+          timeoutId = window.setTimeout(typeNext, 90 + Math.random() * 30);
+        };
+        typingName.textContent = "";
+        typeNext();
+      }
+    }
+
     const menuToggle = document.getElementById("menu-toggle");
     const navLinks = document.getElementById("nav-links");
 
@@ -62,6 +88,8 @@ export function SiteBehaviors() {
     window.addEventListener("scroll", markCurrent, { passive: true });
 
     return () => {
+      cancelled = true;
+      window.clearTimeout(timeoutId);
       menuToggle?.removeEventListener("click", onMenuClick);
       navAnchors.forEach((link) =>
         link.removeEventListener("click", onNavClick),
