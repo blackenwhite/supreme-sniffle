@@ -85,10 +85,10 @@ export default function HomePage() {
       </div>
       <img
         className="hero-image"
-        src="/assassins_creed.jpeg"
-        width="443"
-        height="692"
-        alt="Assassin's Creed character in a white hood and red sash"
+        src="/monchrome_prof_potrait.png"
+        width="1073"
+        height="1466"
+        alt="Monochrome portrait of Nabajyoti in a suit"
       />
     </header>
 

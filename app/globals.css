@@ -245,12 +245,10 @@ hr {
 .hero-image {
   width: 280px;
   height: auto;
-  aspect-ratio: 443 / 692;
+  aspect-ratio: 1073 / 1466;
   flex: 0 0 280px;
   object-fit: contain;
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  background: #111111;
+  border-radius: 12px;
 }
 
 .tools-section,
