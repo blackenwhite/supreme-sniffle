@@ -237,10 +237,10 @@ hr {
 
 .hero-image {
   width: 335px;
-  height: 415px;
+  height: auto;
+  aspect-ratio: 443 / 692;
   flex: 0 0 335px;
-  object-fit: cover;
-  object-position: center 22%;
+  object-fit: contain;
   border: 1px solid var(--line);
   border-radius: 10px;
   background: #111111;
@@ -321,6 +321,7 @@ hr {
 }
 
 #projects,
+#personal,
 #experience,
 #certificate,
 #contact {
@@ -353,6 +354,16 @@ hr {
 .project-card {
   padding: 28px;
   background: var(--card);
+}
+
+a.project-feature,
+a.project-card {
+  color: inherit;
+  text-decoration: none;
+}
+
+a.project-card {
+  display: block;
 }
 
 .project-company {
@@ -518,7 +529,7 @@ a:focus-visible {
 
   .hero-image {
     width: min(335px, 100%);
-    height: 280px;
+    height: auto;
     flex-basis: auto;
   }
 

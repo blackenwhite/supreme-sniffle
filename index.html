@@ -31,6 +31,7 @@
         <div class="nav-links" id="nav-links">
           <a href="#top">Home</a>
           <a href="#projects">Projects</a>
+          <a href="#personal">Personal</a>
           <a href="#experience">Experience</a>
           <a href="#certificate">Certificate</a>
           <a href="#contact">Contact</a>
@@ -200,6 +201,272 @@
             notifications, part of a 40% NPS rise.
           </p>
         </article>
+      </div>
+    </section>
+
+    <hr />
+
+    <section class="works" id="personal">
+      <h2 class="reveal">Personal projects</h2>
+      <a
+        class="project-feature reveal"
+        href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/lsm/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <p class="project-company">Java</p>
+        <h3>LSM store</h3>
+        <p>
+          An integer-key store returns a write only after a shared commit-log
+          force. A durability test checks that a returned write is still there
+          after open, without a flush. get and range read the memtables and
+          sorted runs from newest to oldest, and delete writes a tombstone.
+        </p>
+      </a>
+      <div class="project-grid">
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week7/kafkabrokerpg/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Kafka-like broker with Postgres</h3>
+          <p>
+            An in-process broker stores topics, records, partitions, offsets,
+            and consumer positions in Postgres. A producer appends records by
+            key. A consumer reads from a chosen offset and commits the next
+            one, so a crash before that commit can deliver the record again.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/bloom/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Counting Bloom filter</h3>
+          <p>
+            The filter takes a configurable slot count and hash count, and it
+            hashes with Rabin-Karp double hashing. Each counter is 4 bits and
+            holds a value from 0 to 15. A delete decrements those counters and
+            does not add a false negative.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/Rustom/system-design-arpit-bh/week5/multithreadedtcp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Rust</p>
+          <h3>Multi-threaded TCP servers</h3>
+          <p>
+            Three TCP servers answer ping with pong. One handles a single
+            connection on one thread, one uses an operating system thread per
+            connection, and one uses one thread with epoll for many
+            connections. The epoll server needs Linux, so it is compiled and
+            tested in a Linux Docker container.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week6/gfs/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>In-memory Google File System</h3>
+          <p>
+            The master tracks ordered chunk handles and which chunkservers hold
+            each chunk. Reads that cross a chunk boundary come back as one
+            contiguous array. Writes go through one primary so every replica
+            matches, and appends pad the current chunk so a record stays whole.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/toycdn/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Toy CDN</h3>
+          <p>
+            An edge on port 8081 stores origin responses in memory, each with a
+            time to live. It revalidates with an ETag, can receive HTTP 304,
+            and can purge a stored response. curl prints X-Cache values of HIT,
+            MISS, and REVALIDATED.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/cdnfailover/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>CDN failover</h3>
+          <p>
+            Two origins serve the same site, and one CDN process routes by the
+            Host header for cdn-a.localhost and cdn-b.localhost. A backend puts
+            an 80/20 CDN URL in the response. That split is weighted URL
+            selection, not health-check failover.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week4/unreadmessages/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Unread message indicator</h3>
+          <p>
+            Unread count is a COUNT(*) at read time over 1 million messages,
+            filtered by recipient, conversation, and read_at IS NULL. The same
+            query was about 40 ms with only the primary key, about 2.2 ms with
+            three single-column indexes, and about 0.05 ms with one composite
+            index. Those times were not all measured the same way, so the
+            result is the direction, not one ratio.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week1/db/sharding/prototype/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>PostgreSQL sharding prototype</h3>
+          <p>
+            The prototype routes users across two PostgreSQL shards. Reads are
+            a parallel scatter-gather across those shards.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/postgressharding/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>PostgreSQL sharding lab</h3>
+          <p>
+            The lab creates logical PostgreSQL databases with the same users,
+            profiles, and posts schemas, then routes a query to a shard. It
+            also shows schema drift, where one shard schema does not match the
+            others. A second server migrates a shard with pg_dump and
+            pg_restore, and that path is compared with a slower row by row
+            migration.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week1/mysql/replica/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>MySQL primary and read replica</h3>
+          <p>
+            The prototype sets up replication with global transaction
+            identifiers. The primary takes writes. The replica serves read-only
+            queries.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/neo4j/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Neo4j ingest and pagination</h3>
+          <p>
+            A Java driver demo loads Person nodes and FOLLOWS edges in batches.
+            It pages one user's follow list with SKIP and LIMIT, and again with
+            a cursor. Docker Compose runs Neo4j for the demo.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/dynamodb/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>DynamoDB on Postgres</h3>
+          <p>
+            One DynamoDB table is one Postgres table. The primary key is the
+            partition key plus the sort key, and the other attributes sit in
+            jsonb. Local and global secondary indexes are extra tables written
+            in the same transaction, so a query can sort by status or span
+            customers.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week5/bitcask/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Bitcask</h3>
+          <p>
+            A single-threaded append-only store writes each put to the active
+            log and serves get from an in-memory keydir. delete appends a
+            tombstone, and startup truncates a partial record at the end of
+            the newest log. merge copies only live records out of closed files,
+            then deletes those files.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/s3presign/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>S3 pre-signed URL</h3>
+          <p>
+            A Signature Version 4 signer puts the signature in the query string
+            and prints PUT and GET URLs for a local MinIO bucket. It does not
+            use the AWS SDK or an AWS account. curl uploads and downloads
+            through those URLs, and one GET URL expires after 5 seconds.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week2/broadcast/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Redis broadcast</h3>
+          <p>
+            Each ChatServer publishes a typed line to the broadcast channel,
+            and every other running server prints that line. Servers connect
+            only to Redis. They do not open connections to each other.
+          </p>
+        </a>
+        <a
+          class="project-card reveal"
+          href="https://github.com/blackenwhite/JV/tree/main/projects/system-design-arpit-bh/src/main/java/com/nabajyoti/systemdesign/week3/snowflake/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <p class="project-company">Java</p>
+          <h3>Snowflake IDs</h3>
+          <p>
+            A plain Java HTTP API builds each id on this machine from a
+            timestamp, a worker id, and a sequence. The ids are unique and sort
+            by time, and the API does not call a database for each id. The
+            package handles concurrent callers, clock rollback, worker
+            coordination, and sequence rollover.
+          </p>
+        </a>
       </div>
     </section>
 
