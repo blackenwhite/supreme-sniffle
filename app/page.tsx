@@ -34,7 +34,6 @@ export default function HomePage() {
     <main id="content">
     <header className="hero-section" id="top">
       <div className="hero-text">
-        <p className="hero-status">Open to backend roles</p>
         <h1>
           Hi, I'm<br />
           <span className="hero-name">Nabajyoti</span>
@@ -497,7 +496,6 @@ export default function HomePage() {
 
     <footer className="site-footer">
       <div className="footer-left">
-        <p>Open to backend roles.</p>
         <p>Distributed systems, services, and the path to production.</p>
       </div>
       <div className="footer-right">
